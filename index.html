@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Alladi Asha Kranthi - Cyber Security Analyst & Software Developer. Explore B.Tech credentials, cybersecurity R&D internships, and custom software projects.">
+  <meta name="keywords"
+    content="Alladi Asha Kranthi, Portfolio, Cyber Security, Software Developer, Python, Java, B.Tech, Malla Reddy">
+  <meta name="author" content="Alladi Asha Kranthi">
+  <title>Alladi Asha Kranthi | Cyber Security Trainer & Software Developer</title>
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Alladi Asha Kranthi | Cyber Security Trainer & Software Developer">
+  <meta property="og:description"
+    content="Explore my academic credentials, cyber security R&D internships, and custom development projects.">
+  <meta property="og:image" content="assets/og-image.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Floating Particles & Background Shapes -->
+  <div class="background-decorations">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- Header Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" id="nav-logo-link">
+        <span class="logo-text">Asha<span>.</span></span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+          <li class="nav-item"><a href="#about" class="nav-link">About & Education</a></li>
+          <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+          <li class="nav-item"><a href="#experience" class="nav-link">Experience</a></li>
+          <li class="nav-item"><a href="#awards" class="nav-link">Awards & Certs</a></li>
+          <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Theme Toggle -->
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle dark/light theme" id="theme-toggle-btn">
+          <svg class="sun-icon" viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2"
+            fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2"
+            fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle mobile menu" id="mobile-toggle-btn">
+          <span class="bar bar-1"></span>
+          <span class="bar bar-2"></span>
+          <span class="bar bar-3"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero section">
+      <div class="container hero-container">
+        <div class="hero-content scroll-reveal">
+          <span class="hero-badge">Cyber Security & Development</span>
+          <h1 class="hero-title">
+            Hi, I'm <span class="highlight">Alladi Asha Kranthi</span>
+          </h1>
+          <h2 class="hero-subtitle">
+            I'm a <span class="typed-text"></span><span class="typed-cursor">|</span>
+          </h2>
+          <p class="hero-description">
+            A pragmatic B.Tech Computer Science graduate specializing in Cyber Security and Software Development.
+            Committed to leveraging modern programming skills and cyber safety paradigms to build secure, robust
+            applications.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary" id="hero-primary-btn">View My Projects</a>
+            <a href="https://www.linkedin.com/in/alladi-asha-kranthi?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+              class="btn btn-secondary" id="hero-secondary-btn">Let'sConnect</a>
+          </div>
+        </div>
+
+        <div class="hero-visual scroll-reveal">
+          <div class="visual-wrapper">
+            <div class="visual-circle"></div>
+            <!-- Glass Card -->
+            <div class="glass-card hero-card">
+              <div class="card-header">
+                <div class="dot red"></div>
+                <div class="dot yellow"></div>
+                <div class="dot green"></div>
+              </div>
+              <div class="card-body">
+                <pre><code><span class="keyword">const</span> professional = {
+  name: <span class="string">'Asha Kranthi'</span>,
+  degree: <span class="string">'B.Tech (2025)'</span>,
+  specialty: <span class="string">'Cyber Security R&D'</span>,
+  skills: [<span class="string">'Python'</span>, <span class="string">'Java'</span>, <span class="string">'C'</span>, <span class="string">'MySQL'</span>],
+  integrity: <span class="boolean">true</span>
+};</code></pre>
+              </div>
+            </div>
+            <!-- Dynamic elements floating around -->
+            <div class="floating-badge badge-1">
+              <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2.5" fill="none"
+                class="badge-icon">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+              </svg>
+              <span>Cyber Security R&D</span>
+            </div>
+            <div class="floating-badge badge-2">
+              <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2.5" fill="none"
+                class="badge-icon">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+              <span>Python & MySQL</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Scroll Indicator -->
+      <a href="#about" class="scroll-down" aria-label="Scroll down to About" id="scroll-down-btn">
+        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none">
+          <line x1="12" y1="5" x2="12" y2="19"></line>
+          <polyline points="19 12 12 19 5 12"></polyline>
+        </svg>
+      </a>
+    </section>
+
+    <!-- About Section & Academic Credentials -->
+    <section id="about" class="about section">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">Academic Credentials & Profile</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="about-grid">
+          <!-- Biography and Info -->
+          <div class="about-bio scroll-reveal">
+            <h3 class="bio-title">Career Objective</h3>
+            <p class="bio-text">
+              To work in a pragmatic way in an organization where I can showcase my talent and enhance my skills to meet
+              company goals and objectives with full integrity.
+            </p>
+            <p class="bio-text">
+              As a Computer Science Engineering graduate from Malla Reddy College of Engineering and Technology, I have
+              actively pursued certifications and hands-on internship experience in Cyber Security. I enjoy researching
+              vulnerabilities, studying cryptography standards, and coding clean desktop and web-based applications.
+            </p>
+
+            <div class="stats-grid">
+              <div class="stat-card">
+                <span class="stat-num">2+</span>
+                <span class="stat-label">Internships Done</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">2+</span>
+                <span class="stat-label">Innovative Projects</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">2</span>
+                <span class="stat-label">Major Awards</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Skills display -->
+          <div class="about-skills scroll-reveal">
+            <h3 class="bio-title">Technical Skillset</h3>
+
+            <div class="skills-wrapper">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Cyber Security (Basics, Cryptography)</span>
+                  <span class="skill-pct">90%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" style="width: 90%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Programming Languages (Python, Java, C)</span>
+                  <span class="skill-pct">85%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" style="width: 85%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Database Systems (MySQL)</span>
+                  <span class="skill-pct">80%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" style="width: 80%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Operating Systems (Windows, Linux)</span>
+                  <span class="skill-pct">85%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" style="width: 85%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Office Suites & Canva Designs</span>
+                  <span class="skill-pct">80%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" style="width: 80%;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Academic Credentials Table -->
+        <div class="education-table-container scroll-reveal" style="margin-top: 60px;">
+          <h3 class="bio-title" style="text-align: center; margin-bottom: 24px;">Academic Record</h3>
+          <div class="glass-card table-wrapper">
+            <table class="credentials-table">
+              <thead>
+                <tr>
+                  <th>Course</th>
+                  <th>Institute</th>
+                  <th>Year</th>
+                  <th>Score</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="course-name">B.Tech (CSE)</td>
+                  <td>Malla Reddy College of Engineering and Technology</td>
+                  <td>2025</td>
+                  <td class="score-highlight">73%</td>
+                </tr>
+                <tr>
+                  <td class="course-name">Diploma</td>
+                  <td>Ellenki College of Engineering and Technology</td>
+                  <td>2022</td>
+                  <td class="score-highlight">70%</td>
+                </tr>
+                <tr>
+                  <td class="course-name">X Class</td>
+                  <td>ZPHS BHEL</td>
+                  <td>2019</td>
+                  <td class="score-highlight">88%</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="section-tag">Academic Work</span>
+          <h2 class="section-title">Projects & System Research</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <!-- Filter tabs -->
+        <div class="project-filters scroll-reveal">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="cyber">Cyber Security</button>
+          <button class="filter-btn" data-filter="dev">Development</button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid scroll-reveal">
+          <!-- Project 1 -->
+          <div class="project-card" data-category="dev" data-id="1">
+            <div class="project-img-wrapper">
+              <div class="project-fallback-img img-gradient-1">
+                <div class="visual-placeholder">Image Restoration</div>
+              </div>
+              <div class="project-overlay">
+                <span class="view-details-tag">View Case Details</span>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="proj-tag">Python</span>
+                <span class="proj-tag">Advanced Algorithms</span>
+                <span class="proj-tag">Web App</span>
+              </div>
+              <h3 class="project-title">Image Restoration Website</h3>
+              <p class="project-desc">A web application aiming to overcome the limitations of existing restoration
+                packages by introducing advanced restoration algorithms and custom correction features.</p>
+              <div class="project-links">
+                <button class="btn-text open-modal-trigger" id="project-detail-btn-1">View Project Details</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project-card" data-category="dev" data-id="2">
+            <div class="project-img-wrapper">
+              <div class="project-fallback-img img-gradient-2">
+                <div class="visual-placeholder">Sign Language</div>
+              </div>
+              <div class="project-overlay">
+                <span class="view-details-tag">View Case Details</span>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="proj-tag">Machine Learning</span>
+                <span class="proj-tag">Python</span>
+                <span class="proj-tag">Accessibility</span>
+              </div>
+              <h3 class="project-title">Sign Language Translator</h3>
+              <p class="project-desc">An accessibility system designed to bridge the communication gap for deaf and
+                hard-of-hearing communities using gesture detection and text output.</p>
+              <div class="project-links">
+                <button class="btn-text open-modal-trigger" id="project-detail-btn-2">View Project Details</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="project-card" data-category="cyber" data-id="3">
+            <div class="project-img-wrapper">
+              <div class="project-fallback-img img-gradient-4">
+                <div class="visual-placeholder">R&D Audit</div>
+              </div>
+              <div class="project-overlay">
+                <span class="view-details-tag">View Case Details</span>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="proj-tag">Cyber Security</span>
+                <span class="proj-tag">Threat Hunting</span>
+                <span class="proj-tag">Penetration Audit</span>
+              </div>
+              <h3 class="project-title">Cyber Security Threat Auditing</h3>
+              <p class="project-desc">Research studies and audits investigating threat frameworks, cryptographic
+                methods, and secure local environments compiled during cyber R&D internships.</p>
+              <div class="project-links">
+                <button class="btn-text open-modal-trigger" id="project-detail-btn-3">View Project Details</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Timeline -->
+    <section id="experience" class="experience section">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="section-tag">Career History</span>
+          <h2 class="section-title">Internship Experience</h2>
+          <div class="title-underline"></div>
+        </div>
+        <div class="timeline scroll-reveal">
+          <!-- Timeline Item 1 -->
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">09/2025- 06/2026</span>
+              <h3 class="timeline-role">Office Enablement intern</h3>
+              <h4 class="timeline-company">Algoleap Technologies, Hyderabad, India</h4>
+              <p class="timeline-desc">Acquired ServiceNow concepts
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="timeline scroll-reveal">
+        <!-- Timeline Item 1 -->
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">04/2025 - 07/2025</span>
+            <h3 class="timeline-role">Cyber Security Intern</h3>
+            <h4 class="timeline-company">SPY AGENT, Hindupur, India</h4>
+            <p class="timeline-desc">Worked directly within the Research & Development Department. Maintained a
+              research focus on security threat matrices, penetration vulnerabilities, and local threat hunting
+              protocols.</p>
+          </div>
+        </div>
+
+        <!-- Timeline Item 2 -->
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">05/2024 - 06/2024</span>
+            <h3 class="timeline-role">Cyber Security Intern</h3>
+            <h4 class="timeline-company">Supraja Technologies, Vijayawada, India</h4>
+            <p class="timeline-desc">Acquired foundational qualifications in cybersecurity. Explored networking
+              fundamentals, vulnerability assessment tools, cryptography, and secured local systems administration.
+            </p>
+          </div>
+        </div>
+      </div>
+      </div>
+
+    </section>
+
+    <!-- Awards & Certifications Section -->
+    <section id="awards" class="awards section"
+      style="background-color: var(--bg-secondary); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="section-tag">Achievements</span>
+          <h2 class="section-title">Awards & Certifications</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="awards-grid scroll-reveal">
+          <!-- Award 1 -->
+          <div class="glass-card award-card">
+            <div class="award-icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" stroke="currentColor" stroke-width="2" fill="none">
+                <circle cx="12" cy="8" r="7"></circle>
+                <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+              </svg>
+            </div>
+            <h3 class="award-title">Best Startup Award (Women Sector)</h3>
+            <p class="award-desc">Awarded during Startup Jathara at Atal Incubation Center, Ananthapur for stellar
+              innovation concepts.</p>
+          </div>
+
+          <!-- Award 2 -->
+          <div class="glass-card award-card">
+            <div class="award-icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" stroke="currentColor" stroke-width="2" fill="none">
+                <circle cx="12" cy="8" r="7"></circle>
+                <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+              </svg>
+            </div>
+            <h3 class="award-title">Best Innovation Award</h3>
+            <p class="award-desc">Conferred by Malla Reddy College of Engineering and Technology in recognition of top
+              innovative submissions.</p>
+          </div>
+
+          <!-- Cert 1 -->
+          <div class="glass-card award-card">
+            <div class="award-icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" stroke="currentColor" stroke-width="2" fill="none">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+                <polyline points="10 9 9 9 8 9"></polyline>
+              </svg>
+            </div>
+            <h3 class="award-title">Certificate of Merit</h3>
+            <p class="award-desc">Achieved for outstanding pitches during the college Ideathon competition.</p>
+          </div>
+
+          <!-- Cert 2 -->
+          <div class="glass-card award-card">
+            <div class="award-icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" stroke="currentColor" stroke-width="2" fill="none">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+                <polyline points="10 9 9 9 8 9"></polyline>
+              </svg>
+            </div>
+            <h3 class="award-title">Entrepreneurship & Training</h3>
+            <p class="award-desc">Completed formal certificate of achievement in industrial training and venture
+              formation models.</p>
+          </div>
+
+          <!-- Cert 3 -->
+          <div class="glass-card award-card">
+            <div class="award-icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" stroke="currentColor" stroke-width="2" fill="none">
+                <circle cx="12" cy="12" r="10"></circle>
+                <circle cx="12" cy="12" r="6"></circle>
+                <circle cx="12" cy="12" r="2"></circle>
+              </svg>
+            </div>
+            <h3 class="award-title">Volleyball Silver Medalist</h3>
+            <p class="award-desc">Earned 2nd place volleyball certificate at the School level sports division.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="section-tag">Get in Touch</span>
+          <h2 class="section-title">Connect With Me</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info -->
+          <div class="contact-info scroll-reveal">
+            <h3 class="contact-title">Contact Information</h3>
+            <p class="contact-subtitle">Have an internship vacancy, a joint project, or looking for database support?
+              Drop a line here.</p>
+
+            <div class="contact-details">
+              <div class="detail-card">
+                <div class="detail-icon">
+                  <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <h4>Email Me</h4>
+                  <p><a href="mailto:ashakranthi226@gmail.com">ashakranthi226@gmail.com</a></p>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-submit" id="form-submit-btn">
+                <span class="btn-text-content">Send Message</span>
+                <svg class="send-icon" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2"
+                  fill="none">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+                <div class="btn-spinner"></div>
+              </button>
+              </form>
+            </div>
+          </div>
+        </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-container">
+      <p class="copyright">&copy; 2026 STRINT TECHNOLOGIES PVT.LTD.XLLC.|All rights reserved.</p>
+      <ul class="footer-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div class="modal" id="project-modal" aria-hidden="true" role="dialog">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-wrapper">
+      <div class="modal-content glass-card">
+        <button class="modal-close" id="modal-close-btn" aria-label="Close modal">
+          <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+
+        <div class="modal-grid">
+          <div class="modal-visual">
+            <div class="modal-fallback-img" id="modal-img">
+              <span id="modal-fallback-title">Project Image</span>
+            </div>
+          </div>
+          <div class="modal-info">
+            <div class="modal-tags" id="modal-tags">
+              <!-- Dynamically populated -->
+            </div>
+            <h3 class="modal-project-title" id="modal-title">Project Title</h3>
+            <p class="modal-desc" id="modal-desc">Detailed project description goes here.</p>
+
+            <div class="modal-features-section">
+              <h4>Project Focus & Milestones</h4>
+              <ul class="modal-features" id="modal-features">
+                <!-- Dynamically populated -->
+              </ul>
+            </div>
+
+            <div class="modal-links">
+              <a href="#" target="_blank" class="btn btn-primary" id="modal-live-link">
+                <span>View Solution</span>
+                <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
+              <a href="#" target="_blank" class="btn btn-secondary" id="modal-code-link">
+                <span>Source Code</span>
+                <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="alert" aria-live="assertive">
+    <div class="toast-content glass-card">
+      <div class="toast-icon">
+        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2.5" fill="none">
+          <polyline points="20 6 9 17 4 12"></polyline>
+        </svg>
+      </div>
+      <span class="toast-msg">Message sent successfully! I'll get back to you soon.</span>
+    </div>
+  </div>
+
+  <!-- Main JS file -->
+  <script src="script.js"></script>
+</body>
+
+</html>
